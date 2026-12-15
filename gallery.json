@@ -1,6 +1,12 @@
 [
-  "assets/gloves.webp",
-  "assets/knife.webp",
-  "assets/larp-sense.webp",
-  "assets/menu.webp"
+  "assets/larp-cosmetics/gloves.webp",
+  "assets/larp-cosmetics/knife.webp",
+  "assets/larp-cosmetics/menu.webp",
+  "assets/larp-farm/aura.webp",
+  "assets/larp-farm/freeze.webp",
+  "assets/larp-sense/larp-sense.webp",
+  "assets/larpsense-universal/character.webp",
+  "assets/larpsense-universal/lighting.webp",
+  "assets/larpsense-universal/spotify-menu.webp",
+  "assets/larpsense-universal/world-lyrics.webp"
 ]
